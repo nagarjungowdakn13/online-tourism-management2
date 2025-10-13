@@ -1,0 +1,13 @@
+body.dark-mode {
+  background-color: #121212;
+  color: #f0f0f0;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  transition: all 0.3s ease;
+}
+
+.navbar-dark-mode {
+  background-color: #1f1f1f !important;
+}
