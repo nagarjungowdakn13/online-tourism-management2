@@ -65,3 +65,37 @@ REACT_APP_GOOGLE_CLIENT_ID=...
 - Custom travel requests with email notification
 - Dark/light mode toggle
 - Responsive futuristic UI
+
+## Quickstart (Windows)
+
+Follow these steps to run locally on Windows (cmd):
+
+1. Backend
+
+- Create `backend/.env` by copying `backend/.env.example` and filling values for `DATABASE_URL`, `JWT_SECRET`, `STRIPE_SECRET_KEY`, and email settings.
+- Install and start:
+
+```bat
+cd /d d:\online-tourism-management\backend
+npm install
+npm start
+```
+
+Backend API will be on http://localhost:5000 (health check at `/`).
+
+2. Frontend
+
+```bat
+cd /d d:\online-tourism-management\frontend
+npm install --legacy-peer-deps
+npm start
+```
+
+Frontend will be on http://localhost:3000. The `proxy` in `frontend/package.json` points API calls to `http://localhost:5000` during development.
+
+Troubleshooting
+
+- Postgres connection errors: verify `DATABASE_URL` and that PostgreSQL is running; DB should exist before starting.
+- CORS: ensure `FRONTEND_URL=http://localhost:3000` in backend `.env`.
+- Stripe: use test keys (`sk_test...`); keep secrets in backend only.
+- Google login: package `react-google-login` is deprecated; it still runs, but consider migrating to `@react-oauth/google` later.

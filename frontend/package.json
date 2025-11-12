@@ -10,11 +10,27 @@
     "bootstrap": "^5.3.2",
     "react-bootstrap": "^2.8.0",
     "@stripe/stripe-js": "^1.41.0",
-    "@stripe/react-stripe-js": "^2.15.0",
-    "react-google-login": "^5.2.2"
+    "@stripe/react-stripe-js": "^2.8.0",
+    "react-google-login": "^5.2.2",
+    "react-scripts": "5.0.1",
+    "ajv": "^8.12.0"
   },
   "scripts": {
     "start": "react-scripts start",
+    "dev": "react-scripts start",
     "build": "react-scripts build"
+  },
+  "proxy": "http://localhost:5000",
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
   }
 }

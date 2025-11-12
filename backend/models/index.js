@@ -15,7 +15,7 @@ db.User = require("./User")(sequelize, Sequelize);
 db.TourPackage = require("./TourPackage")(sequelize, Sequelize);
 db.Booking = require("./Booking")(sequelize, Sequelize);
 db.Payment = require("./Payment")(sequelize, Sequelize);
-db.CustomRequest = require("./CustomRequest")(sequelize, Sequelize);
+db.CustomRequest = require("./CustomerRequest")(sequelize, Sequelize);
 
 // Relationships
 db.User.hasMany(db.Booking);
