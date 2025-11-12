@@ -1,0 +1,28 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Build outputs
+frontend/build/
+build/
+dist/
+
+# Local env files
+.env
+**/.env
+
+# OS files
+.DS_Store
+
+# Editor
+.vscode/
+
+# Logs
+*.log
+
+# Backend/frontend specific
+frontend/node_modules/
+backend/node_modules/

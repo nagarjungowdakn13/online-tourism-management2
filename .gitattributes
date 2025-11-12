@@ -1,0 +1,10 @@
+# Force LF in repository, avoid CRLF normalization warnings
+* text=auto eol=lf
+
+# Ensure certain binary files are not changed
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
